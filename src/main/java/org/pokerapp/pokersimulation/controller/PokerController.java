@@ -13,7 +13,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/poker")
-@CrossOrigin(origins = "http://localhost:49789")
+@CrossOrigin(origins = "http://localhost:59317")
 public class PokerController {
     @GetMapping("/hello")
     public String hello() {
